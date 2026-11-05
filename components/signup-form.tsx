@@ -488,12 +488,12 @@ export function SignupForm({
 }: React.ComponentProps<'div'>) {
   return (
     <div
-      className={cn('flex flex-col gap-6 max-w-[37em]', className)}
+      className={cn('flex flex-col gap-2.5 max-w-[37em]', className)}
       {...props}
     >
       <form>
         <FieldGroup>
-          <div className="flex flex-col items-center gap-2 text-center">
+          <div className="flex flex-col items-center text-center">
             <a
               href="#"
               className="flex flex-col items-center gap-2 font-medium"
@@ -577,7 +577,7 @@ export function SignupForm({
           </Field>
         </FieldGroup>
       </form>
-      <FieldDescription className="w-full px-1 text-center text-xs leading-loose text-muted-foreground sm:text-sm px-6 text-center">
+      <FieldDescription className="w-full px-1 text-center text-xs text-muted-foreground sm:text-sm px-6 text-center">
         By clicking continue, you agree to our{' '}
         <a href="/legal/terms-of-service">Terms of Service</a> and{' '}
         <a href="/legal/privacy-policy">Privacy Policy</a>.
