@@ -22,7 +22,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html
       lang="en"
-      className={`${geist.variable} ${geistMono.variable} typeset typeset-docs max-w-[42em]"`}
+      className={`${geist.variable} ${geistMono.variable} typeset typeset-docs max-w-[37em]"`}
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">
