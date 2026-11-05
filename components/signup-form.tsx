@@ -531,7 +531,7 @@ export function SignupForm({
           </Field>{' '}
           <Field>
             <Combobox items={cities}>
-              <ComboboxInput placeholder="Select a city" />
+              <ComboboxInput placeholder="Select a city" required />
               <ComboboxContent>
                 <ComboboxEmpty>No cities found.</ComboboxEmpty>
                 <ComboboxList>
@@ -553,13 +553,7 @@ export function SignupForm({
             </Combobox>{' '}
           </Field>
           <Field>
-            <FieldLabel htmlFor="email">Email</FieldLabel>
-            <Input
-              id="email"
-              type="email"
-              placeholder="m@example.com"
-              required
-            />
+            <Input id="email" type="email" placeholder="Email" required />
           </Field>
           <Field>
             <Button type="submit">Sign up</Button>
