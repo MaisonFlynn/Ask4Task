@@ -498,16 +498,13 @@ export function SignupForm({
               <div className="flex size-8 items-center justify-center rounded-md">
                 <GalleryVerticalEndIcon className="size-6" />
               </div>
-              <span className="sr-only">Acme Inc.</span>
+              <span className="sr-only">Ask4Task</span>
             </a>
-            <h1 className="text-xl font-bold">Welcome to Acme Inc.</h1>
-            <FieldDescription>
-              Already have an account? <a href="#">Sign in</a>
-            </FieldDescription>
+            <h1 className="text-xl font-bold">Welcome to Ask4Task</h1>
           </div>
           <Field>
-            <RadioGroup defaultValue="plus" className="max-w-sm">
-              <FieldLabel htmlFor="plus-plan">
+            <RadioGroup defaultValue="plus" className="flex flex-row">
+              <FieldLabel htmlFor="plus-plan" className="cursor-pointer">
                 <Field orientation="horizontal">
                   <FieldContent>
                     <FieldTitle>I’m an Asker</FieldTitle>
@@ -518,7 +515,7 @@ export function SignupForm({
                   <RadioGroupItem value="plus" id="plus-plan" />
                 </Field>
               </FieldLabel>
-              <FieldLabel htmlFor="pro-plan">
+              <FieldLabel htmlFor="pro-plan" className="cursor-pointer">
                 <Field orientation="horizontal">
                   <FieldContent>
                     <FieldTitle>I’m a Tasker</FieldTitle>
@@ -531,7 +528,11 @@ export function SignupForm({
           </Field>{' '}
           <Field>
             <Combobox items={cities}>
-              <ComboboxInput placeholder="Select a city" required />
+              <ComboboxInput
+                placeholder="Select a city"
+                className="h-[3rem]"
+                required
+              />
               <ComboboxContent>
                 <ComboboxEmpty>No cities found.</ComboboxEmpty>
                 <ComboboxList>
@@ -553,16 +554,25 @@ export function SignupForm({
             </Combobox>{' '}
           </Field>
           <Field>
-            <Input id="email" type="email" placeholder="Email" required />
+            <Input
+              id="email"
+              type="email"
+              placeholder="Email"
+              className="h-[3rem]"
+              required
+            />
           </Field>
           <Field>
-            <Button type="submit">Sign up</Button>
+            <Button type="submit" className="h-[3rem] cursor-pointer">
+              Sign up
+            </Button>
           </Field>
         </FieldGroup>
       </form>
       <FieldDescription className="px-6 text-center">
-        By clicking continue, you agree to our <a href="#">Terms of Service</a>{' '}
-        and <a href="#">Privacy Policy</a>.
+        By clicking continue, you agree to our{' '}
+        <a href="/legal/terms-of-service">Terms of Service</a> and{' '}
+        <a href="/legal/privacy-policy">Privacy Policy</a>.
       </FieldDescription>
     </div>
   );

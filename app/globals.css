@@ -134,7 +134,7 @@
   --typeset-font-body: var(--font-geist);
   --typeset-font-heading: var(--font-geist);
   --typeset-font-mono: var(--font-geist-mono);
-  --typeset-size: 15px;
+  --typeset-size: 18px;
   --typeset-leading: 1.75;
   --typeset-flow: 1.25em;
 }
