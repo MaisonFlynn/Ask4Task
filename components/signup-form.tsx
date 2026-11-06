@@ -514,82 +514,86 @@ export function SignupForm({
               Already have an account? <a href="#">Sign in</a>
             </FieldDescription>
           </div>
-          <Field>
-            <RadioGroup defaultValue="plus" className="flex flex-row">
-              <FieldLabel htmlFor="plus-plan" className="cursor-pointer">
-                <Field orientation="horizontal">
-                  <FieldContent>
-                    <FieldTitle>I’m an Asker</FieldTitle>
-                    <FieldDescription>
-                      Post jobs and hire Taskers
-                    </FieldDescription>
-                  </FieldContent>
-                  <RadioGroupItem value="plus" id="plus-plan" />
-                </Field>
-              </FieldLabel>
-              <FieldLabel htmlFor="pro-plan" className="cursor-pointer">
-                <Field orientation="horizontal">
-                  <FieldContent>
-                    <FieldTitle>I’m a Tasker</FieldTitle>
-                    <FieldDescription>Find jobs and get paid</FieldDescription>
-                  </FieldContent>
-                  <RadioGroupItem value="pro" id="pro-plan" />
-                </Field>
-              </FieldLabel>
-            </RadioGroup>
-          </Field>
-          <Field>
-            <Combobox items={cities}>
-              <ComboboxInput
-                placeholder="Select a city"
-                className="h-[3rem]"
-                required
-              >
+          <div className="flex flex-col gap-2.5 mx-auto max-w-[28em]">
+            <Field>
+              <RadioGroup defaultValue="plus" className="flex flex-row">
+                <FieldLabel htmlFor="plus-plan" className="cursor-pointer">
+                  <Field orientation="horizontal">
+                    <FieldContent>
+                      <FieldTitle>I’m an Asker</FieldTitle>
+                      <FieldDescription>
+                        Post jobs and hire Taskers
+                      </FieldDescription>
+                    </FieldContent>
+                    <RadioGroupItem value="plus" id="plus-plan" />
+                  </Field>
+                </FieldLabel>
+                <FieldLabel htmlFor="pro-plan" className="cursor-pointer">
+                  <Field orientation="horizontal">
+                    <FieldContent>
+                      <FieldTitle>I’m a Tasker</FieldTitle>
+                      <FieldDescription>
+                        Find jobs and get paid
+                      </FieldDescription>
+                    </FieldContent>
+                    <RadioGroupItem value="pro" id="pro-plan" />
+                  </Field>
+                </FieldLabel>
+              </RadioGroup>
+            </Field>
+            <Field>
+              <Combobox items={cities}>
+                <ComboboxInput
+                  placeholder="Select a city"
+                  className="h-[3rem]"
+                  required
+                >
+                  <InputGroupAddon>
+                    <MapPin />
+                  </InputGroupAddon>
+                </ComboboxInput>
+                <ComboboxContent>
+                  <ComboboxEmpty>No cities found.</ComboboxEmpty>
+                  <ComboboxList>
+                    {(group, index) => (
+                      <ComboboxGroup key={group.value} items={group.items}>
+                        <ComboboxLabel>{group.value}</ComboboxLabel>
+                        <ComboboxCollection>
+                          {(item) => (
+                            <ComboboxItem key={item} value={item}>
+                              {item}
+                            </ComboboxItem>
+                          )}
+                        </ComboboxCollection>
+                        {index < cities.length - 1 && <ComboboxSeparator />}
+                      </ComboboxGroup>
+                    )}
+                  </ComboboxList>
+                </ComboboxContent>
+              </Combobox>
+            </Field>
+            <Field>
+              <InputGroup className="h-[3rem]">
+                <InputGroupInput
+                  id="email"
+                  type="email"
+                  placeholder="Email"
+                  required
+                />{' '}
                 <InputGroupAddon>
-                  <MapPin />
+                  <MailIcon />
                 </InputGroupAddon>
-              </ComboboxInput>
-              <ComboboxContent>
-                <ComboboxEmpty>No cities found.</ComboboxEmpty>
-                <ComboboxList>
-                  {(group, index) => (
-                    <ComboboxGroup key={group.value} items={group.items}>
-                      <ComboboxLabel>{group.value}</ComboboxLabel>
-                      <ComboboxCollection>
-                        {(item) => (
-                          <ComboboxItem key={item} value={item}>
-                            {item}
-                          </ComboboxItem>
-                        )}
-                      </ComboboxCollection>
-                      {index < cities.length - 1 && <ComboboxSeparator />}
-                    </ComboboxGroup>
-                  )}
-                </ComboboxList>
-              </ComboboxContent>
-            </Combobox>
-          </Field>
-          <Field>
-            <InputGroup className="h-[3rem]">
-              <InputGroupInput
-                id="email"
-                type="email"
-                placeholder="Email"
-                required
-              />{' '}
-              <InputGroupAddon>
-                <MailIcon />
-              </InputGroupAddon>
-            </InputGroup>
-          </Field>
-          <Field>
-            <Button type="submit" className="h-[3rem] cursor-pointer">
-              Sign up
-            </Button>
-          </Field>
+              </InputGroup>
+            </Field>
+            <Field>
+              <Button type="submit" className="h-[3rem] cursor-pointer">
+                Sign up
+              </Button>
+            </Field>
+          </div>
         </FieldGroup>
       </form>
-      <FieldDescription className="w-full px-1 text-center text-xs text-muted-foreground sm:text-sm px-6 text-center">
+      <FieldDescription className="mx-auto w-full max-w-[28em] px-1 text-center text-xs text-muted-foreground sm:text-sm px-6 text-center">
         By clicking continue, you agree to our{' '}
         <a href="/legal/terms-of-service">Terms of Service</a> and{' '}
         <a href="/legal/privacy-policy">Privacy Policy</a>.
