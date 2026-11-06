@@ -542,7 +542,7 @@ export function SignupForm({
               Welcome to Ask4Task
             </h1>
             <FieldDescription className="max-w-4xl text-base text-balance text-foreground sm:text-lg">
-              Already have an account? <a href="#">Sign in</a>
+              Lorem ipsum dolor sit amet consectetur.
             </FieldDescription>
           </div>
           <div className="flex flex-col gap-2.5 mx-auto w-full max-w-[28em]">
