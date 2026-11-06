@@ -541,7 +541,7 @@ export function SignupForm({
             <h1 className="leading-tighter text-3xl font-semibold tracking-tight text-balance text-primary lg:leading-[1.1] lg:font-semibold xl:text-5xl xl:tracking-tighter max-w-4xl">
               Welcome to Ask<span className="text-destructive">4</span>Task
             </h1>
-            <FieldDescription className="max-w-4xl text-base text-balance text-foreground sm:text-lg">
+            <FieldDescription className="max-w-4xl text-foreground sm:text-lg">
               Lorem ipsum dolor sit amet consectetur.
             </FieldDescription>
           </div>
