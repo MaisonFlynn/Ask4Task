@@ -17,7 +17,7 @@ export default function SignupPage() {
       </video>
 
       <div className="absolute inset-0 bg-black/40"></div>
-      <div className="relative z-10 flex flex-col items-center justify-center h-full text-center text-white space-y-6 px-4">
+      <div className="relative z-10 flex flex-col items-center justify-center h-full text-center text-white space-y-6 p-4">
         <div className="w-full max-w-[37em]">
           <SignupForm />
         </div>
