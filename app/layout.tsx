@@ -1,4 +1,4 @@
-import type { Metadata, Viewport } from 'next';
+import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 import { ThemeProvider } from '@/components/theme-provider';
@@ -18,27 +18,22 @@ export const metadata: Metadata = {
   description: '...',
 };
 
-export const viewport: Viewport = {
-  width: 'device-width',
-  initialScale: 1,
-  viewportFit: 'cover',
-};
-
 export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html
       lang="en"
-      className={`${geist.variable} ${geistMono.variable} typeset typeset-docs`}
+      className={`${geist.variable} ${geistMono.variable} typeset typeset-docs max-w-[37em]"`}
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">
+        {' '}
         <ThemeProvider
           attribute="class"
           defaultTheme="dark"
           enableSystem
           disableTransitionOnChange
         >
-          {children}
+          {children}{' '}
         </ThemeProvider>
       </body>
     </html>
