@@ -2,23 +2,25 @@ import { SignupForm } from '@/components/signup-form';
 
 export default function SignupPage() {
   return (
-    <div className="relative w-full min-h-dvh">
+    <div className="relative h-dvh w-full overflow-hidden">
       <video
         autoPlay
         muted
         loop
         playsInline
         preload="none"
-        className="absolute inset-0 w-full h-full object-cover m-auto rounded-none"
+        className="fixed inset-0 size-full object-cover m-0 rounded-none"
       >
         <source src="/bg-video.mp4" type="video/mp4" />
         Your browser does not support the video tag.
       </video>
 
-      <div className="absolute inset-0 bg-black/40"></div>
-      <div className="relative z-10 flex flex-col items-center justify-center h-full text-center text-white space-y-6 p-4">
-        <div className="w-full max-w-[37em]">
-          <SignupForm />
+      <div className="fixed inset-0 bg-black/40"></div>
+      <div className="absolute inset-0 z-10 overflow-y-auto">
+        <div className="flex min-h-full flex-col items-center justify-center space-y-6 p-4 text-center text-white">
+          <div className="w-full max-w-[37em]">
+            <SignupForm />
+          </div>
         </div>
       </div>
     </div>
