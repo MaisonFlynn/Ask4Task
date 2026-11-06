@@ -1,7 +1,7 @@
 'use client';
 
 import { cn } from 'cn';
-
+import { createClient } from '@/lib/supabase/client';
 import { Button } from '@/components/ui/button';
 import {
   Field,
@@ -30,6 +30,8 @@ import {
   InputGroupAddon,
   InputGroupInput,
 } from '@/components/ui/input-group';
+import { useState } from 'react';
+import { Spinner } from '@/components/ui/spinner';
 
 const cities = [
   {
@@ -490,12 +492,39 @@ export function SignupForm({
   className,
   ...props
 }: React.ComponentProps<'div'>) {
+  const [role, setRole] = useState('Asker');
+  const [city, setCity] = useState('');
+  const [email, setEmail] = useState('');
+  const [isLoading, setIsLoading] = useState(false);
+
+  const handleSignUp = async (e: React.SubmitEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    const supabase = createClient();
+    setIsLoading(true);
+
+    try {
+      const { error } = await supabase.from('Lorem ipsum').insert({
+        Role: role,
+        City: city,
+        Email: email,
+      });
+      if (error) throw error;
+      setRole('Asker');
+      setCity('');
+      setEmail('');
+    } catch (error: unknown) {
+      console.error(error);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
   return (
     <div
       className={cn('flex flex-col gap-2.5 max-w-[37em]', className)}
       {...props}
     >
-      <form>
+      <form onSubmit={handleSignUp}>
         <FieldGroup>
           <div className="flex flex-col items-center text-center">
             <a
@@ -516,8 +545,14 @@ export function SignupForm({
           </div>
           <div className="flex flex-col gap-2.5 mx-auto w-full max-w-[28em]">
             <Field>
-              <RadioGroup defaultValue="plus" className="flex flex-row">
-                <FieldLabel htmlFor="plus-plan" className="cursor-pointer">
+              <RadioGroup
+                defaultValue="Asker"
+                className="flex flex-row"
+                required
+                value={role}
+                onValueChange={(value) => setRole(value)}
+              >
+                <FieldLabel htmlFor="Asker" className="cursor-pointer">
                   <Field orientation="horizontal">
                     <FieldContent>
                       <FieldTitle>I’m an Asker</FieldTitle>
@@ -525,10 +560,10 @@ export function SignupForm({
                         Post jobs and hire Taskers
                       </FieldDescription>
                     </FieldContent>
-                    <RadioGroupItem value="plus" id="plus-plan" />
+                    <RadioGroupItem value="Asker" id="Asker" />
                   </Field>
                 </FieldLabel>
-                <FieldLabel htmlFor="pro-plan" className="cursor-pointer">
+                <FieldLabel htmlFor="Tasker" className="cursor-pointer">
                   <Field orientation="horizontal">
                     <FieldContent>
                       <FieldTitle>I’m a Tasker</FieldTitle>
@@ -536,13 +571,17 @@ export function SignupForm({
                         Find jobs and get paid
                       </FieldDescription>
                     </FieldContent>
-                    <RadioGroupItem value="pro" id="pro-plan" />
+                    <RadioGroupItem value="Tasker" id="Tasker" />
                   </Field>
                 </FieldLabel>
               </RadioGroup>
             </Field>
             <Field>
-              <Combobox items={cities}>
+              <Combobox
+                items={cities}
+                value={city}
+                onValueChange={(value) => setCity(value ?? '')}
+              >
                 <ComboboxInput
                   placeholder="Select a city"
                   className="h-[3rem]"
@@ -579,7 +618,9 @@ export function SignupForm({
                   type="email"
                   placeholder="Email"
                   required
-                />{' '}
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                />
                 <InputGroupAddon>
                   <MailIcon />
                 </InputGroupAddon>
@@ -587,7 +628,14 @@ export function SignupForm({
             </Field>
             <Field>
               <Button type="submit" className="h-[3rem] cursor-pointer">
-                Sign up
+                {isLoading ? (
+                  <>
+                    <Spinner data-icon="inline-start" />
+                    Signing up...
+                  </>
+                ) : (
+                  'Sign up'
+                )}
               </Button>
             </Field>
           </div>
