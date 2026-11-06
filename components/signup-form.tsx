@@ -496,6 +496,7 @@ export function SignupForm({
   const [city, setCity] = useState('');
   const [email, setEmail] = useState('');
   const [isLoading, setIsLoading] = useState(false);
+  const [error, setError] = useState(false);
 
   const handleSignUp = async (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -512,6 +513,7 @@ export function SignupForm({
       setRole('Asker');
       setCity('');
       setEmail('');
+      setError(false);
     } catch (error: unknown) {
       console.error(error);
     } finally {
@@ -524,7 +526,7 @@ export function SignupForm({
       className={cn('flex flex-col gap-2.5 max-w-[37em]', className)}
       {...props}
     >
-      <form onSubmit={handleSignUp}>
+      <form onSubmit={handleSignUp} onInvalid={() => setError(true)}>
         <FieldGroup>
           <div className="flex flex-col items-center text-center">
             <a
@@ -584,6 +586,7 @@ export function SignupForm({
               >
                 <ComboboxInput
                   placeholder="Select a city"
+                  aria-invalid={error && !city}
                   className="h-[3rem]"
                   required
                 >
@@ -617,6 +620,7 @@ export function SignupForm({
                   id="email"
                   type="email"
                   placeholder="Email"
+                  aria-invalid={error && !email}
                   required
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
