@@ -9,6 +9,7 @@ export default function SignupPage() {
         loop
         playsInline
         preload="none"
+        poster="/bg-video-poster.jpg"
         className="fixed inset-0 size-full object-cover m-0 rounded-none"
       >
         <source src="/bg-video.mp4" type="video/mp4" />
