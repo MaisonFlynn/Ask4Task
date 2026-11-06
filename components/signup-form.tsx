@@ -602,7 +602,11 @@ export function SignupForm({
                         <ComboboxLabel>{group.value}</ComboboxLabel>
                         <ComboboxCollection>
                           {(item) => (
-                            <ComboboxItem key={item} value={item}>
+                            <ComboboxItem
+                              key={item}
+                              value={item}
+                              className="cursor-pointer"
+                            >
                               {item}
                             </ComboboxItem>
                           )}
