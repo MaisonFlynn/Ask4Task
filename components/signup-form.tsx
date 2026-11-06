@@ -514,7 +514,7 @@ export function SignupForm({
               Already have an account? <a href="#">Sign in</a>
             </FieldDescription>
           </div>
-          <div className="flex flex-col gap-2.5 mx-auto max-w-[28em]">
+          <div className="flex flex-col gap-2.5 mx-auto w-full max-w-[28em]">
             <Field>
               <RadioGroup defaultValue="plus" className="flex flex-row">
                 <FieldLabel htmlFor="plus-plan" className="cursor-pointer">
