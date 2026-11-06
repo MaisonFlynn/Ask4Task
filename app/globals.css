@@ -130,6 +130,10 @@
   }
 }
 
+input[type='email']:-webkit-autofill {
+  -webkit-background-clip: text;
+}
+
 .typeset-docs {
   --typeset-font-body: var(--font-geist);
   --typeset-font-heading: var(--font-geist);
