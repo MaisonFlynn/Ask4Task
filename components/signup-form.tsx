@@ -11,8 +11,7 @@ import {
   FieldLabel,
   FieldTitle,
 } from '@/components/ui/field';
-import { Input } from '@/components/ui/input';
-import { GalleryVerticalEndIcon } from 'lucide-react';
+import { GalleryVerticalEndIcon, MapPin, MailIcon } from 'lucide-react';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import {
   Combobox,
@@ -26,6 +25,11 @@ import {
   ComboboxList,
   ComboboxSeparator,
 } from '@/components/ui/combobox';
+import {
+  InputGroup,
+  InputGroupAddon,
+  InputGroupInput,
+} from '@/components/ui/input-group';
 
 const cities = [
   {
@@ -533,14 +537,18 @@ export function SignupForm({
                 </Field>
               </FieldLabel>
             </RadioGroup>
-          </Field>{' '}
+          </Field>
           <Field>
             <Combobox items={cities}>
               <ComboboxInput
                 placeholder="Select a city"
                 className="h-[3rem]"
                 required
-              />
+              >
+                <InputGroupAddon>
+                  <MapPin />
+                </InputGroupAddon>
+              </ComboboxInput>
               <ComboboxContent>
                 <ComboboxEmpty>No cities found.</ComboboxEmpty>
                 <ComboboxList>
@@ -559,16 +567,20 @@ export function SignupForm({
                   )}
                 </ComboboxList>
               </ComboboxContent>
-            </Combobox>{' '}
+            </Combobox>
           </Field>
           <Field>
-            <Input
-              id="email"
-              type="email"
-              placeholder="Email"
-              className="h-[3rem]"
-              required
-            />
+            <InputGroup className="h-[3rem]">
+              <InputGroupInput
+                id="email"
+                type="email"
+                placeholder="Email"
+                required
+              />{' '}
+              <InputGroupAddon>
+                <MailIcon />
+              </InputGroupAddon>
+            </InputGroup>
           </Field>
           <Field>
             <Button type="submit" className="h-[3rem] cursor-pointer">
