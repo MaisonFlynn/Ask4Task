@@ -558,7 +558,7 @@ export function SignupForm({
                   <Field orientation="horizontal">
                     <FieldContent>
                       <FieldTitle>I’m an Asker</FieldTitle>
-                      <FieldDescription className="text-xs sm:text-sm leading-none">
+                      <FieldDescription className="text-xs sm:text-sm leading-[1.1]">
                         Post jobs and hire Taskers
                       </FieldDescription>
                     </FieldContent>
@@ -569,7 +569,7 @@ export function SignupForm({
                   <Field orientation="horizontal">
                     <FieldContent>
                       <FieldTitle>I’m a Tasker</FieldTitle>
-                      <FieldDescription className="text-xs sm:text-sm leading-none">
+                      <FieldDescription className="text-xs sm:text-sm leading-[1.1]">
                         Find jobs and get paid
                       </FieldDescription>
                     </FieldContent>
@@ -645,7 +645,7 @@ export function SignupForm({
           </div>
         </FieldGroup>
       </form>
-      <FieldDescription className="mx-auto w-full max-w-[28em] text-center text-xs text-muted-foreground sm:text-sm px-6">
+      <FieldDescription className="mx-auto w-full max-w-[28em] text-center text-xs text-muted-foreground sm:text-sm px-6 leading-[1.1]">
         By clicking continue, you agree to our{' '}
         <a href="/legal/terms-of-service">Terms of Service</a> and{' '}
         <a href="/legal/privacy-policy">Privacy Policy</a>.
