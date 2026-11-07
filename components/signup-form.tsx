@@ -78,7 +78,7 @@ export function SignupForm({
             <h1 className="leading-tighter text-3xl font-semibold tracking-tight text-balance text-primary lg:leading-[1.1] lg:font-semibold xl:text-5xl xl:tracking-tighter max-w-4xl text-center">
               Making every task easier
             </h1>
-            <FieldDescription className="max-w-4xl text-foreground sm:text-lg leading-[1.1] text-balance text-center">
+            <FieldDescription className="max-w-4xl text-foreground sm:text-lg leading-[1.1] text-center">
               Ask4Task connects people needing household work with verified
               service providers, offering a convenient marketplace for home
               services from repairs to renovations.
