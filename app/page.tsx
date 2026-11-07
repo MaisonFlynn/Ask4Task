@@ -37,7 +37,7 @@ export default function SignupPage() {
             variant="outline"
             size="icon"
             aria-label={playing ? 'Pause' : 'Play'}
-            className="size-[3rem] shrink-0 cursor-pointer self-end rounded-full md:fixed md:bottom-4 md:right-4 md:z-20 md:mt-0"
+            className="size-[3rem] shrink-0 cursor-pointer self-end rounded-full md:fixed md:bottom-4 md:right-4 md:z-20 mt-2.5 sm:mt-0"
             onClick={() => {
               const video = videoRef.current;
               if (!video) return;

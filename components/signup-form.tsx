@@ -69,7 +69,7 @@ export function SignupForm({
 
   return (
     <div
-      className={cn('flex flex-col gap-2.5 max-w-[37em] mb-2.5', className)}
+      className={cn('flex flex-col gap-2.5 max-w-[37em]', className)}
       {...props}
     >
       <form onSubmit={handleSignUp} onInvalid={() => setError(true)}>
