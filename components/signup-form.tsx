@@ -11,7 +11,7 @@ import {
   FieldLabel,
   FieldTitle,
 } from '@/components/ui/field';
-import { GalleryVerticalEndIcon, MapPin, MailIcon } from 'lucide-react';
+import { MapPin, MailIcon } from 'lucide-react';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import {
   Combobox,
@@ -75,7 +75,7 @@ export function SignupForm({
       <form onSubmit={handleSignUp} onInvalid={() => setError(true)}>
         <FieldGroup>
           <div className="flex flex-col items-center text-center gap-2.5">
-            <h1 className="leading-tighter text-3xl font-semibold tracking-tight text-balance text-primary lg:leading-[1.1] lg:font-semibold xl:text-5xl xl:tracking-tighter max-w-4xl text-center">
+            <h1 className="text-3xl font-semibold tracking-tight text-balance text-primary leading-none lg:font-semibold xl:text-5xl xl:tracking-tighter max-w-4xl text-center">
               Making every task easier
             </h1>
             <FieldDescription className="max-w-4xl text-foreground sm:text-lg leading-[1.1] text-center">
