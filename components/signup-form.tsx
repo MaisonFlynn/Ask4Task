@@ -2,7 +2,7 @@
 
 import { cn } from 'cn';
 import { createClient } from '@/lib/supabase/client';
-import { Button } from '@/components/ui/button';
+import { Button, buttonVariants } from '@/components/ui/button';
 import {
   Field,
   FieldContent,
@@ -216,34 +216,54 @@ export function SignupForm({
             </DialogDescription>
           </DialogHeader>
           <DialogFooter className="flex-row sm:justify-start gap-2 p-1">
-            <Button
-              variant="ghost"
-              size="icon"
-              className="size-[3rem] cursor-pointer"
+            <a
+              href="https://www.facebook.com/ask4task.ca"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Facebook"
+              className={cn(
+                buttonVariants({ variant: 'ghost', size: 'icon' }),
+                'size-[3rem] cursor-pointer',
+              )}
             >
               <FaFacebook className="size-[1.5rem]" />
-            </Button>
-            <Button
-              variant="ghost"
-              size="icon"
-              className="size-[3rem] cursor-pointer"
+            </a>
+            <a
+              href="https://www.instagram.com/ask4task"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+              className={cn(
+                buttonVariants({ variant: 'ghost', size: 'icon' }),
+                'size-[3rem] cursor-pointer',
+              )}
             >
               <FaInstagram className="size-[1.5rem]" />
-            </Button>
-            <Button
-              variant="ghost"
-              size="icon"
-              className="size-[3rem] cursor-pointer"
+            </a>
+            <a
+              href="https://www.linkedin.com/company/ask4task"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+              className={cn(
+                buttonVariants({ variant: 'ghost', size: 'icon' }),
+                'size-[3rem] cursor-pointer',
+              )}
             >
               <FaLinkedin className="size-[1.5rem]" />
-            </Button>
-            <Button
-              variant="ghost"
-              size="icon"
-              className="size-[3rem] cursor-pointer"
+            </a>
+            <a
+              href="https://www.threads.com/@ask4task"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Threads"
+              className={cn(
+                buttonVariants({ variant: 'ghost', size: 'icon' }),
+                'size-[3rem] cursor-pointer',
+              )}
             >
               <FaThreads className="size-[1.5rem]" />
-            </Button>
+            </a>
           </DialogFooter>
         </DialogContent>
       </Dialog>
