@@ -33,6 +33,20 @@ import {
 import { useState } from 'react';
 import { Spinner } from '@/components/ui/spinner';
 import { CITIES } from '@/lib/constants';
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from '@/components/ui/dialog';
+import {
+  FaFacebook,
+  FaInstagram,
+  FaLinkedin,
+  FaThreads,
+} from 'react-icons/fa6';
 
 export function SignupForm({
   className,
@@ -43,6 +57,7 @@ export function SignupForm({
   const [email, setEmail] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState(false);
+  const [success, setSuccess] = useState(false);
 
   const handleSignUp = async (e: React.SubmitEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -56,6 +71,7 @@ export function SignupForm({
         Email: email,
       });
       if (error) throw error;
+      setSuccess(true);
       setRole('Asker');
       setCity('');
       setEmail('');
@@ -188,6 +204,49 @@ export function SignupForm({
           </div>
         </FieldGroup>
       </form>
+      <Dialog open={success} onOpenChange={setSuccess}>
+        <DialogContent className="sm:max-w-sm">
+          <DialogHeader>
+            <DialogTitle className="leading-[1.1]">
+              Thank you for signing up!
+            </DialogTitle>
+            <DialogDescription className="leading-[1.1]">
+              You&apos;ll hear from us when we publish our next newsletter
+              issue.
+            </DialogDescription>
+          </DialogHeader>
+          <DialogFooter className="flex-row sm:justify-start gap-2 p-1">
+            <Button
+              variant="ghost"
+              size="icon"
+              className="size-[3rem] cursor-pointer"
+            >
+              <FaFacebook className="size-[1.5rem]" />
+            </Button>
+            <Button
+              variant="ghost"
+              size="icon"
+              className="size-[3rem] cursor-pointer"
+            >
+              <FaInstagram className="size-[1.5rem]" />
+            </Button>
+            <Button
+              variant="ghost"
+              size="icon"
+              className="size-[3rem] cursor-pointer"
+            >
+              <FaLinkedin className="size-[1.5rem]" />
+            </Button>
+            <Button
+              variant="ghost"
+              size="icon"
+              className="size-[3rem] cursor-pointer"
+            >
+              <FaThreads className="size-[1.5rem]" />
+            </Button>
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
       <FieldDescription className="mx-auto w-full max-w-[28em] text-center text-xs text-muted-foreground sm:text-sm px-6 leading-[1.1]">
         By clicking continue, you agree to our{' '}
         <a href="/legal/terms-of-service">Terms of Service</a> and{' '}
