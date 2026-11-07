@@ -50,7 +50,7 @@ export function SignupForm({
     setIsLoading(true);
 
     try {
-      const { error } = await supabase.from('Lorem ipsum').insert({
+      const { error } = await supabase.from('Signup').insert({
         Role: role,
         City: city,
         Email: email,
