@@ -25,7 +25,7 @@ export default function SignupPage() {
         Your browser does not support the video tag.
       </video>
 
-      <div className="fixed inset-0 bg-black/40"></div>
+      <div className="fixed inset-0 bg-black/60"></div>
       <div className="absolute inset-0 z-10 overflow-y-auto">
         <div className="flex min-h-full flex-col items-center p-4 text-center text-white">
           <div className="flex w-full flex-1 items-center justify-center">
