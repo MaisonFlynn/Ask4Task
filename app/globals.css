@@ -130,8 +130,11 @@
   }
 }
 
+input[type='email']:autofill,
 input[type='email']:-webkit-autofill {
   -webkit-background-clip: text;
+  -webkit-text-fill-color: var(--foreground);
+  transition: background-color 1.7976931348623157e308s;
 }
 
 .typeset-docs {
