@@ -65,7 +65,7 @@ export function SignupForm({
     setIsLoading(true);
 
     try {
-      const { error } = await supabase.from('Signup').insert({
+      const { error } = await supabase.from('Waitlist').insert({
         Role: role,
         City: city,
         Email: email,
@@ -194,10 +194,10 @@ export function SignupForm({
                 {isLoading ? (
                   <>
                     <Spinner data-icon="inline-start" />
-                    Signing up...
+                    Joining the waitlist...
                   </>
                 ) : (
-                  'Sign up'
+                  'Join the waitlist'
                 )}
               </Button>
             </Field>
@@ -208,7 +208,7 @@ export function SignupForm({
         <DialogContent className="sm:max-w-sm">
           <DialogHeader>
             <DialogTitle className="leading-[1.1]">
-              Thank you for signing up!
+              Thanks for subscribing!
             </DialogTitle>
             <DialogDescription className="leading-[1.1]">
               You&apos;ll hear from us when we publish our next newsletter
