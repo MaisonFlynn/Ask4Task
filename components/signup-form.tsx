@@ -47,6 +47,7 @@ import {
   FaLinkedin,
   FaThreads,
 } from 'react-icons/fa6';
+import { Badge } from '@/components/ui/badge';
 
 export function SignupForm({
   className,
@@ -91,6 +92,9 @@ export function SignupForm({
       <form onSubmit={handleSignUp} onInvalid={() => setError(true)}>
         <FieldGroup>
           <div className="flex flex-col items-center text-center gap-3.75">
+            <Badge variant="default" className="-mb-1.25">
+              Coming Soon
+            </Badge>
             <h1 className="text-3xl font-semibold tracking-tight text-balance text-primary leading-none lg:font-semibold xl:text-5xl xl:tracking-tighter max-w-4xl text-center">
               Making every task easier
             </h1>
