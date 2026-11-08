@@ -92,7 +92,7 @@ export function SignupForm({
       <form onSubmit={handleSignUp} onInvalid={() => setError(true)}>
         <FieldGroup>
           <div className="flex flex-col items-center text-center gap-2 mb-2">
-            <Badge variant="default">Coming Soon</Badge>
+            <Badge variant="secondary">Coming Soon</Badge>
             <h1 className="text-3xl font-semibold tracking-tight text-balance text-primary leading-none lg:font-semibold xl:text-5xl xl:tracking-tighter max-w-4xl text-center [text-box:trim-both_cap_alphabetic] mb-2">
               Making every task easier
             </h1>
