@@ -93,10 +93,10 @@ export function SignupForm({
         <FieldGroup>
           <div className="flex flex-col items-center text-center gap-2 mb-2">
             <Badge variant="secondary">Coming Soon</Badge>
-            <h1 className="text-3xl font-semibold tracking-tight text-balance text-primary leading-none lg:font-semibold xl:text-5xl xl:tracking-tighter max-w-4xl text-center [text-box:trim-both_cap_alphabetic] mb-2">
+            <h1 className="text-3xl font-semibold tracking-tight text-balance text-primary leading-none lg:font-semibold xl:text-5xl xl:tracking-tighter max-w-4xl text-center [text-box:trim-both_cap_alphabetic] md:[text-box:trim-start_cap_alphabetic]">
               Making every task easier
             </h1>
-            <FieldDescription className="max-w-4xl text-foreground sm:text-lg leading-[1.1] text-center [text-box:trim-both_cap_alphabetic]">
+            <FieldDescription className="max-w-4xl text-foreground sm:text-lg leading-[1.1] text-center ">
               Ask4Task connects people needing household work with verified
               service providers, offering a convenient marketplace for home
               services from repairs to renovations.
