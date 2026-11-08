@@ -93,7 +93,7 @@ export function SignupForm({
         <FieldGroup>
           <div className="flex flex-col items-center text-center gap-2.5 mb-2.5">
             <Badge variant="default">Coming Soon</Badge>
-            <h1 className="text-3xl font-semibold tracking-tight text-balance text-primary leading-none lg:font-semibold xl:text-5xl xl:tracking-tighter max-w-4xl text-center [text-box:trim-both_cap_alphabetic] mt-[0.0103em] mb-[0.1673em] sm:mb-[0.171em] md:mt-[0.0063em] md:mb-[0.1746em] xl:mt-[0.0077em] xl:mb-[0.1567em] max-[474px]:mb-[0.0122em]">
+            <h1 className="text-3xl font-semibold tracking-tight text-balance text-primary leading-none lg:font-semibold xl:text-5xl xl:tracking-tighter max-w-4xl text-center [text-box:trim-both_cap_alphabetic] mt-[0.0103em] mb-[0.1673em] sm:mb-[0.1618em] md:mt-[0.0063em] md:mb-[0.163em] xl:mt-[0.0077em] xl:mb-[0.161em] max-[474px]:mb-[0.0217em]">
               Making every task easier
             </h1>
             <FieldDescription className="max-w-4xl text-foreground sm:text-lg leading-[1.1] text-center [text-box:trim-both_cap_alphabetic] mb-[0.179em] sm:mb-[0.1525em] md:mb-[0.169em] xl:mb-[0.175em]">
