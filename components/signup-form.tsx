@@ -11,7 +11,7 @@ import {
   FieldLabel,
   FieldTitle,
 } from '@/components/ui/field';
-import { MapPin, MailIcon } from 'lucide-react';
+import { MapPin, MailIcon, CircleCheck } from 'lucide-react';
 import { RadioGroup, RadioGroupItem } from '@/components/ui/radio-group';
 import {
   Combobox,
@@ -209,7 +209,8 @@ export function SignupForm({
       <Dialog open={success} onOpenChange={setSuccess}>
         <DialogContent className="sm:max-w-sm">
           <DialogHeader>
-            <DialogTitle className="leading-[1.1]">
+            <DialogTitle className="flex items-center gap-2 leading-[1.1]">
+              <CircleCheck aria-label="Check" className="text-green-600" />
               Thanks for subscribing!
             </DialogTitle>
             <DialogDescription className="leading-[1.1]">
