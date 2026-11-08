@@ -86,25 +86,23 @@ export function SignupForm({
 
   return (
     <div
-      className={cn('flex flex-col gap-2.5 max-w-[37em]', className)}
+      className={cn('flex flex-col gap-5 max-w-[37em]', className)}
       {...props}
     >
       <form onSubmit={handleSignUp} onInvalid={() => setError(true)}>
         <FieldGroup>
-          <div className="flex flex-col items-center text-center gap-3.75">
-            <Badge variant="default" className="-mb-1.25">
-              Coming Soon
-            </Badge>
-            <h1 className="text-3xl font-semibold tracking-tight text-balance text-primary leading-none lg:font-semibold xl:text-5xl xl:tracking-tighter max-w-4xl text-center">
+          <div className="flex flex-col items-center text-center gap-2.5 mb-2.5">
+            <Badge variant="default">Coming Soon</Badge>
+            <h1 className="text-3xl font-semibold tracking-tight text-balance text-primary leading-none lg:font-semibold xl:text-5xl xl:tracking-tighter max-w-4xl text-center [text-box:trim-both_cap_alphabetic] mt-[0.0103em] mb-[0.1673em] sm:mb-[0.171em] md:mt-[0.0063em] md:mb-[0.1746em] xl:mt-[0.0077em] xl:mb-[0.1567em] max-[474px]:mb-[0.0122em]">
               Making every task easier
             </h1>
-            <FieldDescription className="max-w-4xl text-foreground sm:text-lg leading-[1.1] text-center mb-1.25">
+            <FieldDescription className="max-w-4xl text-foreground sm:text-lg leading-[1.1] text-center [text-box:trim-both_cap_alphabetic] mb-[0.179em] sm:mb-[0.1525em] md:mb-[0.169em] xl:mb-[0.175em]">
               Ask4Task connects people needing household work with verified
               service providers, offering a convenient marketplace for home
               services from repairs to renovations.
             </FieldDescription>
           </div>
-          <div className="flex flex-col gap-2.5 mx-auto w-full max-w-[28em] mb-1.25">
+          <div className="flex flex-col gap-2.5 mx-auto w-full max-w-[28em]">
             <Field>
               <RadioGroup
                 defaultValue="Asker"
@@ -271,7 +269,7 @@ export function SignupForm({
           </DialogFooter>
         </DialogContent>
       </Dialog>
-      <FieldDescription className="mx-auto w-full max-w-[28em] text-center text-xs text-muted-foreground sm:text-sm px-6 leading-[1.1]">
+      <FieldDescription className="mx-auto w-full max-w-[28em] text-center text-xs text-muted-foreground sm:text-sm px-6 leading-[1.1] [text-box:trim-both_cap_alphabetic] mt-[-0.059em] sm:mt-[-0.047em] md:mt-[-0.032em]">
         By clicking continue, you agree to our{' '}
         <a href="/legal/terms-of-service">Terms of Service</a> and{' '}
         <a href="/legal/privacy-policy">Privacy Policy</a>.
