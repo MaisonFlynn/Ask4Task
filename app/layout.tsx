@@ -15,7 +15,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: 'Ask4Task',
-  description: '...',
+  description:
+    'Ask4Task connects people needing household work with verified service providers, offering a convenient marketplace for home services from repairs to renovations.',
 };
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {

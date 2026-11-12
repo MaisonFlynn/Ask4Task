@@ -1,8 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Ask4Task',
-  description: '...',
+  title: 'Privacy Policy – Ask4Task',
 };
 
 export default function Page() {
